@@ -73,7 +73,7 @@ On the [releases page](https://github.com/imbecility/go-huggingface-hub/releases
 
 | direct download                                                                                                         |
 |-------------------------------------------------------------------------------------------------------------------------|
-| [Linux x64](https://github.com/imbecility/go-huggingface-hub/releases/latest/download/hfhub-x64.tar.gz)                 |
+| [Linux x64](https://github.com/imbecility/go-huggingface-hub/releases/latest/download/hfhub-linux-x64.tar.gz)                 |
 | [Linux ARM](https://github.com/imbecility/go-huggingface-hub/releases/latest/download/hfhub-linux-arm.tar.gz)           |
 | [macOS Apple Silicon](https://github.com/imbecility/go-huggingface-hub/releases/latest/download/hfhub-macos-arm.tar.gz) |
 | [macOS Intel](https://github.com/imbecility/go-huggingface-hub/releases/latest/download/hfhub-macos-intel.tar.gz)       |
